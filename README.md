@@ -12,7 +12,7 @@ Repozytorium zawiera **instalatory i pliki aktualizacji**. [English version](#en
 Obsługa tabletu wymaga środowiska Microsoft .NET 10; aplikacja może je pobrać i zainstalować.
 
 ## Aktualizacje
-Aplikacja raz dziennie sprawdza, czy jest dostępna nowa wersja, i wyświetla listę zmian. Aktualizacja rozpoczyna się po zatwierdzeniu przez użytkownika. Pobrany plik jest weryfikowany na podstawie podpisanej listy aktualizacji. Automatyczne sprawdzanie można wyłączyć w ustawieniach.
+Aplikacja raz dziennie sprawdza, czy jest dostępna nowa wersja, i wyświetla listę zmian, w której nowości i naprawione błędy są opisane osobno. Aktualizacja rozpoczyna się po zatwierdzeniu przez użytkownika. Pobrany plik jest weryfikowany na podstawie podpisanej listy aktualizacji. Automatyczne sprawdzanie można wyłączyć w ustawieniach.
 
 ## Obsługiwane urządzenia
 - **Pełna obsługa:** AULA HERO 68 HE, Dark Project Novus, Logitech G733 oraz tablety rozpoznawane przez silnik tabletu.
@@ -36,7 +36,7 @@ Aura Hub is a Windows app that configures a keyboard, mouse, tablet and headset 
 Tablet support requires Microsoft .NET 10; the app can download and install it.
 
 ### Updates
-The app checks for a new version once a day and shows the list of changes. An update starts only after you confirm it. The downloaded file is verified against a signed update list. Automatic checking can be turned off in Settings.
+The app checks for a new version once a day and shows the list of changes, with new features and bug fixes listed separately. An update starts only after you confirm it. The downloaded file is verified against a signed update list. Automatic checking can be turned off in Settings.
 
 ### Supported devices
 - **Full support:** AULA HERO 68 HE, Dark Project Novus, Logitech G733 and tablets recognized by the tablet engine.
