@@ -18,10 +18,8 @@ Aplikacja raz dziennie sprawdza, czy jest dostępna nowa wersja, i wyświetla li
 - **Pełna obsługa:** AULA HERO 68 HE, Dark Project Novus, Logitech G733 oraz tablety rozpoznawane przez silnik tabletu.
 - **Tylko odczyt:** wybrane klawiatury AULA HERO, Akko i MonsGeek oraz myszki Logitech, Pulsar, LAMZU, VXE i Scyrox. Lista zmian każdego wydania wymienia dodane modele.
 
-Do korektora, dźwięku przestrzennego i filtrów głosu słuchawek potrzebny jest sterownik Logitech, który nie jest dołączony do instalatora.
-
 ## Zgłoszenia
-Błąd lub prośbę o obsługę urządzenia można zgłosić w zakładce [Issues](https://github.com/AuraHosting/aura-hub-releases/issues). Zgłoszenia są publiczne, dlatego nie należy umieszczać w nich danych osobowych.
+Błąd lub prośbę o obsługę urządzenia można zgłosić w zakładce [Issues](https://github.com/AuraHosting/aura-hub-releases/issues).
 
 ---
 
@@ -42,7 +40,5 @@ The app checks for a new version once a day and shows the list of changes, with 
 - **Full support:** AULA HERO 68 HE, Dark Project Novus, Logitech G733 and tablets recognized by the tablet engine.
 - **Read-only:** selected AULA HERO, Akko and MonsGeek keyboards, and Logitech, Pulsar, LAMZU, VXE and Scyrox mice. The notes of each release list the added models.
 
-The headset equalizer, surround sound and voice filters require the Logitech driver, which is not included in the installer.
-
 ### Reporting
-Report a problem or request device support in [Issues](https://github.com/AuraHosting/aura-hub-releases/issues). Reports are public, so do not include personal data.
+Report a problem or request device support in [Issues](https://github.com/AuraHosting/aura-hub-releases/issues).
