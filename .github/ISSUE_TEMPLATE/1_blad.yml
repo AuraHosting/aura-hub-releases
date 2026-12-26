@@ -1,0 +1,47 @@
+name: Błąd / Bug
+description: Coś nie działa tak, jak powinno / Something does not work as it should
+title: "[bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Zgłoszenie jest **publiczne**. Najszybciej zgłosić błąd z aplikacji (ikona robaka w belce okna), bo dane techniczne dołączą się same.
+        This report is **public**. The quickest way is the bug icon in the app's title bar: it attaches the technical data.
+  - type: textarea
+    id: what
+    attributes:
+      label: Co się stało? / What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Co miało się stać? / What did you expect?
+  - type: textarea
+    id: steps
+    attributes:
+      label: Jak to powtórzyć? / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Raport z aplikacji, zrzut ekranu lub film / App report, screenshot or video
+      description: W oknie zgłoszenia w aplikacji jest przycisk „Kopiuj”. Obrazy i filmy można tu przeciągnąć. / Use "Copy" in the app's report window. Drag images and videos here.
+  - type: input
+    id: device
+    attributes:
+      label: Urządzenie / Device
+      placeholder: np. AULA HERO 68 HE
+  - type: input
+    id: version
+    attributes:
+      label: Wersja Aura Hub / Version
+      description: Ustawienia, zakładka „O aplikacji” / Settings, About tab
+    validations:
+      required: true
