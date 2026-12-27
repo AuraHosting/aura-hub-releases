@@ -12,12 +12,12 @@ Repozytorium zawiera **instalatory i pliki aktualizacji**. [English version](#en
 Obsługa tabletu wymaga środowiska Microsoft .NET 10; aplikacja może je pobrać i zainstalować.
 
 ## Aktualizacje
-Aplikacja raz dziennie sprawdza, czy jest dostępna nowa wersja, i pokazuje w ustawieniach listę zmian z nowościami i naprawionymi błędami. Aktualizacja rozpoczyna się po zatwierdzeniu przez użytkownika. Pobrany plik jest weryfikowany na podstawie podpisanej listy aktualizacji. Automatyczne sprawdzanie można wyłączyć w ustawieniach.
+Aplikacja raz dziennie sprawdza, czy jest dostępna nowa wersja, i proponuje aktualizację. Rozpoczyna się ona po zatwierdzeniu przez użytkownika. Pobrany plik jest weryfikowany na podstawie podpisanej listy aktualizacji. Automatyczne sprawdzanie można wyłączyć w ustawieniach.
 
 ## Obsługiwane urządzenia
 | Rodzaj | Pełna obsługa | Ograniczona obsługa |
 | --- | --- | --- |
-| Klawiatury | AULA HERO 68 HE, Dark Project Onionite | SteelSeries Apex 3 (samo rozpoznanie) |
+| Klawiatury | AULA HERO 68 HE, Dark Project Onionite | SteelSeries Apex 3 (przypisania i makra przez aplikację, światło w zapisie testowym) |
 | Myszki | Dark Project Novus, Logitech G309 LIGHTSPEED | Rampage PROTE M5 i SteelSeries Rival 3 Gen 2 (zapis testowy), Logitech PRO X2 SUPERSTRIKE (tylko odczyt) |
 | Słuchawki | Logitech G733 | |
 | Tablety | modele rozpoznawane przez aplikację | |
@@ -43,12 +43,12 @@ Aura Hub is a Windows app that configures a keyboard, mouse, tablet and headset 
 Tablet support requires Microsoft .NET 10; the app can download and install it.
 
 ### Updates
-The app checks for a new version once a day and shows the list of changes in Settings, with new features and bug fixes. An update starts only after you confirm it. The downloaded file is verified against a signed update list. Automatic checking can be turned off in Settings.
+The app checks for a new version once a day and offers to update. An update starts only after you confirm it. The downloaded file is verified against a signed update list. Automatic checking can be turned off in Settings.
 
 ### Supported devices
 | Type | Full support | Limited support |
 | --- | --- | --- |
-| Keyboards | AULA HERO 68 HE, Dark Project Onionite | SteelSeries Apex 3 (recognition only) |
+| Keyboards | AULA HERO 68 HE, Dark Project Onionite | SteelSeries Apex 3 (key assignments and macros through the app, lighting in test writing) |
 | Mice | Dark Project Novus, Logitech G309 LIGHTSPEED | Rampage PROTE M5 and SteelSeries Rival 3 Gen 2 (test writing), Logitech PRO X2 SUPERSTRIKE (read-only) |
 | Headsets | Logitech G733 | |
 | Tablets | models recognized by the app | |
